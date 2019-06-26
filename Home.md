@@ -19,5 +19,19 @@
 ### 2. description  
 ### 3. user_id
 
+## * Classes: 
+### 1. title
+### 2. description  
+### 3. category_id
+### 4. instructor_id
+### 5. student_id
+
+  
+
+
      
 
+
+***
+
+***
