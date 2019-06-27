@@ -23,7 +23,7 @@ category_id          | integer|
 
 
       Categories      |type   |
-|---------------------|:-------:|
+|---------------------|:-----:|
   title               |string|
   description         |string|
   user_id             |integer|
@@ -35,8 +35,8 @@ category_id          | integer|
   title               |string|
   description         |string|
   category_id         |integer|
- instructor_id         | integer|
- student_id            | integer|
+  instructor_id       | integer|
+  student_id          | integer|
   
 
 
