@@ -22,15 +22,15 @@ category             | string|
 category_id          | integer|
 
 
-      Categories      |type   |
-|---------------------|:-----:|
+      Categories:      |type   |
+|-------------------- |:-----:|
   title               |string|
   description         |string|
   user_id             |integer|
 
 
 
-      Classes         |type   |
+      Classes:         |type   |
 |---------------------|:-------:|
   title               |string|
   description         |string|
