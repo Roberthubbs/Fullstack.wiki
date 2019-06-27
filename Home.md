@@ -22,11 +22,11 @@ category             | string|
 category_id          | integer|
 
 
-      Categories:    |type   |
-|-------------------- |:-----:|
-  title               |string|
-  description         |string|
-  user_id             |integer|
+      Categories:  |type   |
+|------------------|:-----:|
+  title            |string|
+  description      |string|
+  user_id          |integer|
 
 
 
