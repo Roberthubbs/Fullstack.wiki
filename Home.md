@@ -16,6 +16,16 @@ session_token      |string |
 ### 5. category
 ### 6. category_id
 
+  Projects:          |type   |
+|---------------------|:-------:|
+  id                |integer|
+  uploaded_user_id   |integer|
+ downloaded_user_ids |integer|
+title               |string |
+ body                 |string |
+category             | string|
+category_id          | integer|
+
 ## * Categories: 
 ### 1. title
 ### 2. description  
