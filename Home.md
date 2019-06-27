@@ -1,12 +1,12 @@
 # Schema: 
 
-## * Users:           |type   |
+  Users:           |type   |
 |---------------------|:-------:|
- 1. id                |integer|
- 2. saved projects    |integer|
- 3. uploaded projects |integer|
-4. session_token      |string |
- 5. password_digest   |string |
+  id                |integer|
+  saved projects    |integer|
+  uploaded projects |integer|
+session_token      |string |
+  password_digest   |string |
 
 ## * Projects: 
 ### 1. uploaded_user_id
