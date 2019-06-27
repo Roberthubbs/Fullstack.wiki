@@ -30,13 +30,13 @@ category_id          | integer|
 
 
 
-      Classes:       |type   |
-|---------------------|:-------:|
-  title               |string|
-  description         |string|
-  category_id         |integer|
-  instructor_id       | integer|
-  student_id          | integer|
+      Classes:     |type   |
+|-------------------|:-------:|
+  title             |string|
+  description       |string|
+  category_id       |integer|
+  instructor_id     | integer|
+  student_id        | integer|
   
 
 
