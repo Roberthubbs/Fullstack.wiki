@@ -28,7 +28,7 @@ category_id          | integer| null_false |
 
 
 
-  Classes:         |type   |   details . |
+  Classes:         |type   |   details  |
 |-------------------|:-------:|:--------:|
   title             |string| null_false |
   description       |string| null_false |
