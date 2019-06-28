@@ -1,6 +1,6 @@
 
 
-  Users:           |type   |            |
+  Users:           |type   |    detail   |
 |---------------------|:-------:|:-----:|
   saved projects    |integer| null_false |
   uploaded projects |integer| null_false |
@@ -10,32 +10,31 @@ session_token      |string | null_false |
 
 ### Add Index: username, session_token unique: true
 
-  Projects:          |type   |
-|---------------------|:-------:|
-  id                |integer|
-  uploaded_user_id   |integer|
- downloaded_user_ids |integer|
-title               |string |
- body                 |string |
-category             | string|
-category_id          | integer|
+  Projects:          |type   | details  |
+|---------------------|:-------:|:-----:|
+  uploaded_user_id   |integer| null_false |
+ downloaded_user_ids |integer| null_false |
+title               |string | null_false |
+ body                 |string | null_false |
+category             | string| null_false |
+category_id          | integer| null_false |
 
 
-  Categories:      |type   |                                            
-|------------------|:-----:|
-  title            |string|
-  description      |string|
-  user_id          |integer|
+  Categories:      |type   | details |                                           
+|------------------|:-----:|:---------:|
+  title            |string| null_false |
+  description      |string| null_false |
+  user_id          |integer| null_false |
 
 
 
-  Classes:         |type   |
-|-------------------|:-------:|
-  title             |string|
-  description       |string|
-  category_id       |integer|
-  instructor_id     | integer|
-  student_id        | integer|
+  Classes:         |type   |   details . |
+|-------------------|:-------:|:--------:|
+  title             |string| null_false |
+  description       |string| null_false |
+  category_id       |integer| null_false |
+  instructor_id     | integer| null_false |
+  student_id        | integer|           |
   
 
 
