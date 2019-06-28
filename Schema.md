@@ -2,8 +2,6 @@
 
   Users:           |type   |    detail   |
 |---------------------|:-------:|:-----:|
-  saved projects    |integer| null_false |
-  uploaded projects |integer| null_false |
   username          |string| null_false |
 session_token      |string | null_false |
   password_digest   |string | null_false |
@@ -37,8 +35,10 @@ category_id          | integer| null_false |
   student_id        | integer|           |
   
 
-
-     
+ saved projects    |integer| null_false |
+ uploaded projects |integer| null_false |
+user_id            |      |
+  media           |      |
 
 
 
