@@ -1,13 +1,12 @@
 
 
-  Users:           |type   |
-|---------------------|:-------:|
-  id                |integer|
-  saved projects    |integer|
-  uploaded projects |integer|
-  username          |string|
-session_token      |string |
-  password_digest   |string |
+  Users:           |type   |            |
+|---------------------|:-------:|:-----:|
+  saved projects    |integer| null_false |
+  uploaded projects |integer| null_false |
+  username          |string| null_false |
+session_token      |string | null_false |
+  password_digest   |string | null_false |
 
 ### Add Index: username, session_token unique: true
 
