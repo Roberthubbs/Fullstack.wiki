@@ -1,6 +1,7 @@
 ```javascript 
 
 {
+ entities: {
     users: {
         1: {
             id: 1,
@@ -47,5 +48,6 @@
                 projects: "Create a Simple Robot at Home",
         }
     }
-  { loading: false }
+  ui: { loading: false }
+}
 }
