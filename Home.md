@@ -1,2 +1,4 @@
-[[Schema]]
-[[Backend routes]]
+* [[Schema]]
+* [[Backend routes]]
+* [[Frontend routes]]
+* [[MVP List]]
