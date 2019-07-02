@@ -11,10 +11,11 @@
 * `signup` 
   * `Sign Up page` 
 * `/projects` 
-  * `/ProjectIndex/Item` 
+  * `/ProjectIndexItem` 
 * `/projects/id`
-  * `Specific Project show page` 
-  * `Also see likes and comments` 
+  * `ProjectShow` 
+      * `ProjectLikes`
+      * `ProjectComments`
 * `/user/id` 
   * `UserShow` 
 * `/project/new` 
