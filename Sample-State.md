@@ -16,22 +16,22 @@
         2: {
             title: "how to build a custom bird house",
             description: "Today we will work together and in three short hours have a bird house built",
-            uploader_id: 43,
-            downloader_ids: [2,9,33]
+            uploaderId: 43,
+            downloaderIds: [2,9,33]
         },
         9: {
             title: "Make your own lamps",
             description: "These custom lamps are as cheap as they are cute",
-            uploader_id: 12,
-            downloader_ids: [3, 93, 10]
+            uploaderId: 12,
+            downloaderIds: [3, 93, 10]
         }
     },
     classes:{
         4: {
             title: "Math & You",
             description: "simple arithmetic to aid your everyday life",
-            instructor_id: "73",
-            student_ids: [14,8,24]
+            instructorId: "73",
+            studentIds: [14,8,24]
         }
     }
     categories: {
