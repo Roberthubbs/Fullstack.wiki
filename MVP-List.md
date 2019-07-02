@@ -6,6 +6,7 @@
      * Users can upload projects 
      * Users can follow projects
 # 4. Upload Images (2 days, 7/9-7/11/2019)
+     * Utilize activestorage to allow users to upload images 
 # 5. Comments (1 day, 7/12/2019)
      * Users can comment on projects
 # 6. Search Bar (1 day, 7/13/2019)
