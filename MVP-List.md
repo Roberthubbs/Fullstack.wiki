@@ -13,6 +13,6 @@
 # 7. Production README (1 day, 7/13/2019)
 
 ## Bonus 
-### `Likes (1 day)`
+### Likes (1 day)
      * `Users can like other projects and posts`
      * `This will show up as a count of total likes`
