@@ -10,17 +10,17 @@
   * `Login Page` 
 * `signup` 
   * `Sign Up page` 
-* `projects` 
-  * `Index of all projects` 
-* `projects/id`
+* `/projects` 
+  * `/ProjectIndex/Item` 
+* `/projects/id`
   * `Specific Project show page` 
   * `Also see likes and comments` 
-* `user/id` 
-  * `See a users uploaded and liked projects` 
-* `project/new` 
-  * `Create a new project` 
-* `projects/id/edit` 
-  * `Edit a project the user has uploaded`
+* `/user/id` 
+  * `UserShow` 
+* `/project/new` 
+  * `ProjectForm` 
+* `/projects/id/edit` 
+  * `ProjectForm`
 
 
 `All links will be available on either the nav bar or footer`
