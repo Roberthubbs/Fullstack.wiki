@@ -5,11 +5,14 @@
 # 3. Projects (2 days, 7/7-7/8/2019)
      * Users can upload projects 
      * Users can follow projects
-# 4. Likes (1 day, 7/9/2019)
-     * Users can like other projects and posts
-     * This will show up as a count of total likes
-# 5. Comments (1 day, 7/10/2019)
+#4. Upload Images (2 days, 7/9-7/11/2019)
+# 5. Comments (1 day, 7/12/2019)
      * Users can comment on projects
-# 6. Search Bar (2 days, 7/11-7/12/2019)
+# 6. Search Bar (1 day, 7/13/2019)
      * Users can search by category or for project name
-# 7. Production README (1 day, 7/113/2019)
+# 7. Production README (1 day, 7/13/2019)
+
+## Bonus 
+### Likes (1 day)
+     `* Users can like other projects and posts
+     * This will show up as a count of total likes`
