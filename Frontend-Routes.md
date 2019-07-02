@@ -1,8 +1,8 @@
 ### App Structure 
-`Root`
-   `App` 
-      `NavBar`
-       Content 
+* `Root`
+   * `App` 
+      * `NavBar`
+      *  Content 
 ### Routes 
 * `/`
   * `Splash` 
