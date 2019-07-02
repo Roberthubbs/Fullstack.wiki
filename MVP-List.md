@@ -14,5 +14,5 @@
 
 ## Bonus 
 ### Likes (1 day)
-     `* Users can like other projects and posts
-     * This will show up as a count of total likes`
+     `* Users can like other projects and posts`
+     `* This will show up as a count of total likes`
