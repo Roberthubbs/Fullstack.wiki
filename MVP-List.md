@@ -9,7 +9,7 @@
      * Utilize activestorage to allow users to upload images 
 # 5. Comments (1 day, 7/12/2019)
      * Users can comment on projects
-# Search Bar (1 day, 7/13/2019)
+# 6. Search Bar (1 day, 7/13/2019)
      * Users can search by category or for project name
 # 7. Production README (1 day, 7/13/2019)
 
