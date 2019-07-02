@@ -5,20 +5,20 @@
        Content 
 ### Routes 
 * `/`
-  * Splash 
+  * `Splash` 
 * `/login`
-  * Login Page 
+  * `Login Page` 
 * `signup` 
-  * Sign Up page 
+  * `Sign Up page` 
 * `projects` 
-  * Index of all projects 
+  * `Index of all projects` 
 * `projects/id`
-  * Specific Project show page 
-  * Also see likes and comments 
+  * `Specific Project show page` 
+  * `Also see likes and comments` 
 * `user/id` 
-  * See a users uploaded and liked projects 
+  * `See a users uploaded and liked projects` 
 * `project/new` 
-  * Create a new project 
+  * `Create a new project` 
 * `projects/id/edit` 
-  * Edit a project the user has uploaded
+  * `Edit a project the user has uploaded`
   
