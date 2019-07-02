@@ -21,4 +21,7 @@
   * `Create a new project` 
 * `projects/id/edit` 
   * `Edit a project the user has uploaded`
+
+
+`All links will be available on either the nav bar or footer`
   
