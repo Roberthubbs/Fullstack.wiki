@@ -1,5 +1,5 @@
 ### Welcome to the Fishables Wiki.  
-[fishables.herokuapp.com]
+[fishables.com](https://fishables.herokuapp.com/)
 
 # Fishables design documents
 * [[Schema]]
